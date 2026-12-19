@@ -1,8 +1,11 @@
 title: "Mountain Goat"
-description: "Engineering stories — architecture, tools, and case studies."
-baseurl: ""          
+description: "Engineering stories on cloud platforms, data engineering, architecture, and open source."
+baseurl: ""
 url: "https://mountaingoat.in"
 email: "siva@mountaingoat.in"
+
+# Keep the main website at / and publish all Jekyll posts under /blog/.
+permalink: /blog/:categories/:year/:month/:day/:title/
 
 markdown: kramdown
 theme: minima
