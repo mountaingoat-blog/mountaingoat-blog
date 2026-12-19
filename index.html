@@ -1,17 +1,61 @@
 ---
 layout: default
-title: Home
+title: Mountain Goat | Engineering and Open Source
 ---
-<h2>Latest posts</h2>
-<div class="post-list">
-  {% for post in site.posts %}
-  <div>
-    <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-    <div class="meta">{{ post.date | date: "%b %-d, %Y" }}</div>
-    <p>{{ post.excerpt | strip_html | truncate: 180 }}</p>
+
+<style>
+  .home-hero{padding:58px 0 48px;border-bottom:1px solid #e8edf3}
+  .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#0b6efd}
+  .home-hero h2{font-size:clamp(36px,6vw,58px);line-height:1.08;letter-spacing:-.045em;max-width:760px;margin:16px 0}
+  .home-hero p{font-size:18px;line-height:1.7;color:#586474;max-width:700px}
+  .home-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .home-button{display:inline-block;padding:12px 18px;border-radius:7px;background:#0b6efd;color:#fff;font-weight:700}
+  .home-button.secondary{background:#eef4ff;color:#0b55c5}
+  .home-section{padding:38px 0;border-bottom:1px solid #e8edf3}
+  .home-section h3{font-size:24px;margin:0 0 10px}
+  .home-section p{color:#586474;line-height:1.7;max-width:760px}
+  .focus-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+  .focus-card{border:1px solid #e5eaf0;border-radius:10px;padding:20px}
+  .focus-card h4{margin:0 0 8px;font-size:17px}
+  .focus-card p{font-size:14px;margin:0}
+  @media(max-width:700px){.focus-grid{grid-template-columns:1fr}.home-hero{padding:38px 0}}
+</style>
+
+<section class="home-hero">
+  <div class="eyebrow">Mountain Goat · Engineering</div>
+  <h2>Building better foundations for modern engineering.</h2>
+  <p>
+    A space for practical thinking on cloud platforms, data engineering,
+    platform architecture, and open source. Exploring the ideas, tools,
+    and engineering decisions behind reliable technology.
+  </p>
+  <div class="home-actions">
+    <a class="home-button" href="/blog/">Explore the blog</a>
+    <a class="home-button secondary" href="mailto:{{ site.email }}">Get in touch</a>
   </div>
-  {% endfor %}
-  {% if site.posts == empty %}
-    <p class="meta">No posts yet — create your first one in <code>_posts/</code>.</p>
-  {% endif %}
-</div>
+</section>
+
+<section class="home-section">
+  <h3>Areas of exploration</h3>
+  <p>Technical writing and practical work across the systems that help engineering teams build, operate, and improve software platforms.</p>
+  <div class="focus-grid">
+    <div class="focus-card">
+      <h4>Cloud &amp; Platform Engineering</h4>
+      <p>Cloud-native infrastructure, Kubernetes, automation, reliability, and platform operations.</p>
+    </div>
+    <div class="focus-card">
+      <h4>Data Engineering</h4>
+      <p>Data platforms, integration patterns, analytics infrastructure, and FinOps-aware design.</p>
+    </div>
+    <div class="focus-card">
+      <h4>Open Source</h4>
+      <p>Open source adoption, project contributions, software assurance, and secure engineering practices.</p>
+    </div>
+  </div>
+</section>
+
+<section class="home-section">
+  <h3>From the engineering journal</h3>
+  <p>Read field notes, architecture explorations, and lessons learned from hands-on engineering.</p>
+  <a class="home-button" href="/blog/">Visit Mountain Goat Blog →</a>
+</section>
